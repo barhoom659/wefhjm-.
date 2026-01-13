@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { background: #87ceeb; font-family: Arial, sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+.container { text-align: center; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+canvas { display: block; margin: 20px auto; border: 2px solid #333; background: #87ceeb; }
+.toolbar { margin-bottom: 10px; }
+button { margin: 0 5px; padding: 10px 15px; background: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+button:hover { background: #45a049; }
+#inventory { display: flex; justify-content: center; margin: 10px 0; }
+.slot { width: 60px; height: 60px; border: 2px solid #333; margin: 0 5px; display: flex; align-items: center; justify-content: center; background: #ddd; cursor: pointer; font-size: 12px; position: relative; }
+.slot canvas { width: 50px; height: 50px; }
+.slot.active { border-color: #ff0; background: #fff; }
+.slot.disabled { background: #aaa; cursor: not-allowed; }
+.count { position: absolute; bottom: 2px; right: 2px; font-size: 10px; background: rgba(0,0,0,0.5); color: white; padding: 1px 3px; border-radius: 2px; }
+p { color: #666; }

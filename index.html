@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Minecraft New</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Minecraft New</h1>
+    <div class="toolbar">
+      <button id="clear">Clear</button>
+      <button id="save">Save</button>
+      <button id="load">Load</button>
+    </div>
+    <canvas id="game" width="800" height="600"></canvas>
+    <div id="inventory">
+      <div class="slot active" data-type="dirt"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+      <div class="slot" data-type="stone"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+      <div class="slot" data-type="wood"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+      <div class="slot" data-type="leaves"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+      <div class="slot" data-type="grass"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+      <div class="slot" data-type="sand"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+      <div class="slot" data-type="water"><canvas width="50" height="50"></canvas><span class="count">10</span></div>
+    </div>
+    <p>Player: Arrow keys to move. Click to place (consume) or break (collect) blocks. 1-7 to select type.</p>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
